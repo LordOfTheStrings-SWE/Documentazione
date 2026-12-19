@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!--
+  TEMPLATE DEL SITO. index.html viene generato da questo file con:
+      python genera_sito.py
+
+  - Ogni fase è un blocco tra <!- - FASE:Nome - -> e <!- - /FASE - ->
+    (senza spazi tra i trattini). Scrivete i blocchi in ordine cronologico,
+    dal più vecchio al più recente: è lo script a mostrarli dal più recente
+    in alto, oppure a mostrare solo la fase attuale (vedi genera_sito.py).
+  - Dentro ogni blocco, <!- - DOCUMENTI - -> viene sostituito con i riquadri
+    dei PDF in Risorse/Nome/.
+  - <!- - NAVIGAZIONE - -> diventa la barra con i link alle fasi mostrate
+    (sparisce se ne viene mostrata una sola).
+  Testi, titoli e descrizioni si modificano qui.
+-->
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentazione di Progetto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- INTESTAZIONE / HEADER -->
+    <header class="site-header">
+        <div class="container header-content">
+            <div class="brand">
+                <img src="logo.jpeg" alt="Logo Gruppo" class="logo">
+                <div>
+                    <h1>Lord of the Strings | I.S. 26/27</h1>
+                    <p class="subtitle">Repo per la documentazione ufficiale di progetto</p>
+                </div>
+            </div>
+            <div class="header-links">
+                <a href="mailto:lordofthestrings03@gmail.com" class="btn btn-outline">Contattaci</a>
+                <a href="https://github.com/LordOfTheStrings-SWE/Documentazione.git" target="_blank" rel="noopener"
+                    class="btn btn-primary">
+                    Repository GitHub
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVIGAZIONE -->
+
+    <!-- CONTENUTO PRINCIPALE -->
+    <main class="container">
+
+        <!-- FASE:Candidatura -->
+        <section id="candidatura" class="doc-section">
+            <div class="section-header">
+                <h2>Candidatura</h2>
+                <p>Documenti ufficiali di candidatura e verbali delle riunioni.</p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- DOCUMENTI -->
+            </div>
+        </section>
+        <!-- /FASE -->
+
+        <!-- FASE:RTB -->
+        <section id="rtb" class="doc-section">
+            <div class="section-header">
+                <h2>RTB - Requirements and Technology Baseline</h2>
+                <p>Descrizione in arrivo...</p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- DOCUMENTI -->
+            </div>
+        </section>
+        <!-- /FASE -->
+
+        <!-- FASE:PB -->
+        <section id="pb" class="doc-section">
+            <div class="section-header">
+                <h2>PB - Product Baseline</h2>
+                <p>Descrizione in arrivo...</p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- DOCUMENTI -->
+            </div>
+        </section>
+        <!-- /FASE -->
+
+    </main>
+
+    <!-- FOOTER / PIÈ DI PAGINA -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>A.A. 2026/2027 Gruppo 18 Lord of the Strings — Progetto di Ingegneria del Software.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
